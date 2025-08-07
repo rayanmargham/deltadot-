@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3 uid="uid://deg7qo2iaw2fv"]
+
+[ext_resource type="Script" uid="uid://bqu56g7u28nne" path="res://PLACE/device_show.gd" id="1_ll3ty"]
+[ext_resource type="Texture2D" uid="uid://ddnjmemfvahj7" path="res://PLACE/IMAGE_SOUL_BLUR.png" id="2_sh1gs"]
+[ext_resource type="AudioStream" uid="uid://contqdxpqvahs" path="res://PLACE/AUDIO_APPEARANCE.wav" id="3_628dk"]
+
+[node name="DeviceShow" type="Node2D"]
+texture_filter = 1
+scale = Vector2(1.5, 1.5)
+script = ExtResource("1_ll3ty")
+soul_texture = ExtResource("2_sh1gs")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_628dk")

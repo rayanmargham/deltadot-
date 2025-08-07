@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://buhgdu0nevr2v"]
+
+[ext_resource type="Script" uid="uid://bq43ykxjsycab" path="res://PLACE/device_selection.gd" id="1_xmqve"]
+[ext_resource type="FontFile" uid="uid://dodsejhre13d6" path="res://PLACE/determination-gaster.otf" id="2_w6bu0"]
+
+[node name="DeviceSelection" type="Node2D"]
+script = ExtResource("1_xmqve")
+goner = true
+font = ExtResource("2_w6bu0")

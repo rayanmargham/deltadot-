@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3 uid="uid://6stqhtdy8360"]
+
+[ext_resource type="Script" uid="uid://bwgo8kma0xpfg" path="res://PLACE/place_contact.gd" id="1_rya0g"]
+[ext_resource type="PackedScene" uid="uid://jr77fobp1iwc" path="res://PLACE/gastertyper.tscn" id="2_8b1tn"]
+[ext_resource type="AudioStream" uid="uid://be8gbtj0sadmb" path="res://PLACE/AUDIO_DRONE.wav" id="3_8b1tn"]
+
+[node name="PlaceContact" type="Node2D"]
+script = ExtResource("1_rya0g")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_8b1tn")
+autoplay = true
+
+[node name="Gastertype" parent="." instance=ExtResource("2_8b1tn")]

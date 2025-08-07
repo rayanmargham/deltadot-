@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://ch38vlq086hjd"]
+
+[ext_resource type="Script" uid="uid://coqxj74yj8l4d" path="res://PLACE/DEPTHS.gd" id="1_sy42c"]
+
+[node name="DEPTH" type="Node2D"]
+modulate = Color(0.577009, 0.577008, 0.577008, 1)
+script = ExtResource("1_sy42c")
